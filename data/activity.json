@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T14:44:11.706Z",
+  "generated": "2026-11-29T14:44:11.269Z",
   "curated": [
     {
       "repo": "systemd/systemd",
@@ -514,6 +514,22 @@
     }
   ],
   "extra": [
+    {
+      "repo": "OpenPrinting/libcupsfilters",
+      "number": 388,
+      "title": "image-zoom: stay inside the cropped area at the tile edges",
+      "state": "merged",
+      "url": "https://github.com/OpenPrinting/libcupsfilters/pull/388",
+      "merged_at": "2026-11-28T22:41:24Z"
+    },
+    {
+      "repo": "ultravnc/UltraVNC",
+      "number": 437,
+      "title": "repeater: webgui fixes for auth decoding, memhits.var and idle sessions",
+      "state": "merged",
+      "url": "https://github.com/ultravnc/UltraVNC/pull/437",
+      "merged_at": "2026-11-28T19:07:23Z"
+    },
     {
       "repo": "cronie-crond/cronie",
       "number": 251,
