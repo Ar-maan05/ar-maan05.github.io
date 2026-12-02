@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T17:45:01.330Z",
+  "generated": "2026-12-02T00:41:33.284Z",
   "curated": [
     {
       "repo": "systemd/systemd",
@@ -514,6 +514,14 @@
     }
   ],
   "extra": [
+    {
+      "repo": "sudo-project/sudo",
+      "number": 610,
+      "title": "sudoers: reject trailing characters after a timespec fraction",
+      "state": "merged",
+      "url": "https://github.com/sudo-project/sudo/pull/610",
+      "merged_at": "2026-12-01T21:40:26Z"
+    },
     {
       "repo": "OpenPrinting/libcupsfilters",
       "number": 388,

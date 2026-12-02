@@ -3,9 +3,10 @@
   "downloads_display": "22,000+",
   "downloads_short": "22k+",
   "version": "2.2.0",
-  "merged_prs": 122,
+  "merged_prs": 123,
   "repos_merged": 26,
   "repo_merged": {
+    "sudo-project/sudo": 6,
     "OpenPrinting/libcupsfilters": 9,
     "ultravnc/UltraVNC": 1,
     "lsof-org/lsof": 5,
@@ -16,7 +17,6 @@
     "OpenPrinting/libppd": 4,
     "OpenPrinting/cups-browsed": 3,
     "esnet/iperf": 1,
-    "sudo-project/sudo": 5,
     "ppp-project/ppp": 3,
     "OpenPrinting/cups": 3,
     "avahi/avahi": 2,
@@ -33,5 +33,5 @@
     "lancedb/lancedb": 5,
     "lightpanda-io/browser": 3
   },
-  "generated": "2026-11-30T17:44:43.194Z"
+  "generated": "2026-12-02T00:41:18.918Z"
 }
