@@ -564,6 +564,12 @@ app = with_persistence(mcp, backend=<span class="s">"redis"</span>, url=<span cl
         </div>
 
         <ol class="prs" id="advisory-body">
+            <li class="pr advisory" data-advisory="GHSA-wr95-2j89-rj7q" data-repo="FreeRDP/FreeRDP">
+              <p class="pr-meta"><span class="col-repo">FreeRDP/FreeRDP</span><span class="col-date">2026-12-03</span><span class="col-sev">Medium · CVSS 6.5</span></p>
+              <h3 class="col-title"><a href="https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-wr95-2j89-rj7q" target="_blank" rel="noopener">Unbounded server channel reassembly for cliprdr, rdpdr and rail</a></h3>
+              <p class="col-why">The GHSA-xm53-352c-57jw length check covered only one reassembly path, so an authenticated client could open a fragmented cliprdr message, never finish it, and grow the server’s memory until the session ended. gnome-remote-desktop is affected in its default setup. Fixed in 3.34.0.</p>
+              <button class="btn-verify" type="button" aria-label="Debug GHSA-wr95-2j89-rj7q">Debug</button>
+            </li>
             <li class="pr advisory" data-advisory="GHSA-4375-qwr5-8vjj" data-repo="lxc/incus">
               <p class="pr-meta"><span class="col-repo">lxc/incus</span><span class="col-date">2026-11-27</span><span class="col-sev">Critical · CVSS 9.9</span></p>
               <h3 class="col-title"><a href="https://github.com/lxc/incus/security/advisories/GHSA-4375-qwr5-8vjj" target="_blank" rel="noopener">Restricted projects can reach host files and host root through disk devices and VM disks</a></h3>
