@@ -1,18 +1,18 @@
 {
-  "downloads": 22000,
-  "downloads_display": "22,000+",
-  "downloads_short": "22k+",
+  "downloads": 23000,
+  "downloads_display": "23,000+",
+  "downloads_short": "23k+",
   "version": "2.2.0",
-  "merged_prs": 123,
+  "merged_prs": 124,
   "repos_merged": 26,
   "repo_merged": {
     "sudo-project/sudo": 6,
+    "util-linux/util-linux": 12,
     "OpenPrinting/libcupsfilters": 9,
     "ultravnc/UltraVNC": 1,
     "lsof-org/lsof": 5,
     "AcademySoftwareFoundation/openexr": 2,
     "fwupd/fwupd": 6,
-    "util-linux/util-linux": 11,
     "OpenPrinting/cups-filters": 4,
     "OpenPrinting/libppd": 4,
     "OpenPrinting/cups-browsed": 3,
@@ -33,5 +33,5 @@
     "lancedb/lancedb": 5,
     "lightpanda-io/browser": 3
   },
-  "generated": "2026-12-03T05:52:44.032Z"
+  "generated": "2026-12-04T06:33:38.756Z"
 }

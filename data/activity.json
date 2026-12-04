@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T05:53:00.853Z",
+  "generated": "2026-12-04T06:33:51.637Z",
   "curated": [
     {
       "repo": "systemd/systemd",
@@ -514,6 +514,14 @@
     }
   ],
   "extra": [
+    {
+      "repo": "util-linux/util-linux",
+      "number": 4807,
+      "title": "fallocate: don't dig holes past the end of --length",
+      "state": "merged",
+      "url": "https://github.com/util-linux/util-linux/pull/4807",
+      "merged_at": "2026-12-03T09:16:41Z"
+    },
     {
       "repo": "sudo-project/sudo",
       "number": 610,
