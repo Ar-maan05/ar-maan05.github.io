@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T06:33:51.637Z",
+  "generated": "2026-12-05T14:53:17.027Z",
   "curated": [
     {
       "repo": "systemd/systemd",
@@ -514,6 +514,14 @@
     }
   ],
   "extra": [
+    {
+      "repo": "esnet/iperf",
+      "number": 2100,
+      "title": "check the -l block size before truncating it to an int",
+      "state": "merged",
+      "url": "https://github.com/esnet/iperf/pull/2100",
+      "merged_at": "2026-12-04T23:26:17Z"
+    },
     {
       "repo": "util-linux/util-linux",
       "number": 4807,
