@@ -205,4 +205,19 @@
   }
   debugOn(ledgerList, "data-pr");
   debugOn(doc.getElementById("advisory-body"), "data-advisory");
+
+  // Advisory summary line, counted from the rows so it never goes stale.
+  var advStats = doc.querySelector("[data-adv-stats]");
+  if (advStats) {
+    var rows = doc.querySelectorAll("#advisory-body [data-advisory]"), sev = {}, repos = {};
+    Array.prototype.forEach.call(rows, function (li) {
+      var s = li.querySelector("[data-sev]");
+      if (s) sev[s.getAttribute("data-sev")] = (sev[s.getAttribute("data-sev")] || 0) + 1;
+      repos[li.getAttribute("data-repo")] = 1;
+    });
+    var n = function (x) { return '<span class="num">' + x + "</span>"; };
+    var sevs = [["critical", sev.critical], ["high", sev.high]].filter(function (x) { return x[1]; });
+    advStats.innerHTML = n(rows.length) + " published across " + n(Object.keys(repos).length) + " projects" +
+      (sevs.length ? ": " + sevs.map(function (x) { return n(x[1]) + " " + x[0]; }).join(", ") : "") + ".";
+  }
 })();

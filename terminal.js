@@ -57,7 +57,7 @@
         title: a ? a.textContent.trim() : id,
         url: a ? a.href : "",
         date: d ? d.textContent.trim() : "",
-        sev: v ? v.textContent.trim() : "",
+        sev: v ? (v.getAttribute("data-label") || v.textContent.trim()) : "",
         note: w ? w.textContent.trim() : ""
       };
     });

@@ -1437,3 +1437,82 @@ main > section { padding-block: var(--s-7); border-top: 0; }
 /* Terminal status badge: monochrome when a replay is done (replay output
    keeps red/green, which marks the bug and the fix) */
 .ts-mode.is-done { background: var(--t-strong); color: var(--t-bg); }
+
+/* ===========================================================================
+   Advisories: featured cards for the strongest findings, compact rows for
+   the rest. Monochrome like the rest of the page: severity is carried by
+   the score, the word next to it, and fill weight, never by color alone.
+   =========================================================================== */
+
+/* Score badge: the CVSS number is the headline; the word says what it means. */
+.advisory .adv-score {
+  display: inline-flex; flex-direction: column; align-items: center; justify-content: center;
+  min-width: 3.6rem; padding: 6px 8px;
+  border: 1px solid var(--rule-strong); border-radius: var(--r-md);
+  font-family: var(--mono); color: var(--ink-soft); font-weight: 400; line-height: 1.1;
+}
+.adv-score .adv-num { font-size: 20px; font-weight: 500; color: var(--ink); letter-spacing: -0.02em; }
+.adv-score .adv-word { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.08em; margin-top: 3px; }
+.advisory .adv-score[data-sev="high"] { border-color: var(--ink-soft); color: var(--ink); }
+.advisory .adv-score[data-sev="critical"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.adv-score[data-sev="critical"] .adv-num { color: var(--paper); }
+
+/* Featured */
+.adv-featured {
+  list-style: none; padding: 0; margin: 0;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-3);
+}
+.adv-card {
+  display: flex; flex-direction: column; gap: 10px;
+  padding: var(--s-4);
+  background: var(--paper-raised);
+  border: 1px solid var(--rule); border-radius: var(--r-lg);
+  transition: border-color var(--t-fast) var(--ease-out), transform var(--t-fast) var(--ease-out);
+}
+.adv-card:hover, .adv-card:focus-within { border-color: var(--rule-strong); background: var(--paper-raised); transform: translateY(-2px); }
+.adv-card-head { display: flex; align-items: center; gap: 14px; margin-bottom: 4px; }
+.adv-card .adv-score { min-width: 4.4rem; padding: 8px 10px; }
+.adv-card .adv-num { font-size: 28px; }
+.adv-card .pr-meta { display: flex; flex-direction: column; gap: 2px; font-family: var(--mono); font-size: 13px; }
+.adv-card .col-repo { color: var(--ink-soft); }
+.adv-card .col-date { color: var(--ink-muted); font-size: 12px; }
+.adv-impact { font-size: 19px; line-height: 1.3; font-weight: 600; color: var(--ink); letter-spacing: -0.01em; }
+.adv-card .col-title { font-size: 14px; line-height: 1.45; font-weight: 500; }
+.adv-card .col-title a { color: var(--ink-soft); text-decoration: underline; text-decoration-color: var(--rule-strong); text-underline-offset: 3px; }
+.adv-card .col-title a:hover { color: var(--ink); text-decoration-color: currentColor; }
+.adv-card .col-why { font-size: 14px; line-height: 1.55; color: var(--ink-soft); }
+.adv-card .col-why a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--rule-strong); text-underline-offset: 3px; }
+.adv-card-foot { margin-top: auto; padding-top: 10px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.adv-card-foot .btn-verify { margin-left: auto; }
+.adv-tags { font-family: var(--mono); font-size: 11.5px; color: var(--ink-muted); }
+
+/* The rest: compact rows with the score badge in the margin */
+.adv-more-label {
+  margin: var(--s-6) 0 var(--s-2);
+  font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em;
+  color: var(--ink-muted);
+}
+.adv-rest { border-top: 1px solid var(--rule); }
+.pr.adv-row {
+  grid-template-columns: 4.4rem minmax(0, 1fr) auto;
+  grid-template-areas: "score meta action" "score title action" "score why action";
+  align-items: start; padding: 16px var(--s-3);
+}
+.adv-row .adv-score { grid-area: score; align-self: start; }
+.adv-row .pr-meta { flex-direction: row; flex-wrap: wrap; gap: 0 12px; font-size: 12px; }
+.adv-row .col-repo { overflow: visible; }
+.adv-row .col-date { white-space: nowrap; }
+.adv-row .col-title { font-size: 15.5px; }
+.adv-row .col-why { font-size: 14px; }
+
+@media (max-width: 920px) {
+  .adv-featured { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 600px) {
+  .pr.adv-row {
+    grid-template-columns: 3.8rem minmax(0, 1fr);
+    grid-template-areas: "score meta" "score title" "score why" "score action";
+  }
+  .adv-row .btn-verify { justify-self: start; margin-top: 6px; }
+}
+@media (prefers-reduced-motion: reduce) { .adv-card:hover, .adv-card:focus-within { transform: none; } }
