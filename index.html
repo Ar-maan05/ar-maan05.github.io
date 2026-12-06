@@ -564,6 +564,12 @@ app = with_persistence(mcp, backend=<span class="s">"redis"</span>, url=<span cl
         </div>
 
         <ol class="prs" id="advisory-body">
+            <li class="pr advisory" data-advisory="GHSA-223f-xp9f-5p4c" data-repo="FreeRDP/FreeRDP">
+              <p class="pr-meta"><span class="col-repo">FreeRDP/FreeRDP</span><span class="col-date">2026-12-06</span><span class="col-sev">High · CVSS 7.1</span></p>
+              <h3 class="col-title"><a href="https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-223f-xp9f-5p4c" target="_blank" rel="noopener">rdpsnd server frees client formats without the lock while SendSamples reads them</a></h3>
+              <p class="col-why">A client could resend its audio formats mid-session. The server freed and reallocated the array without taking the lock, while the thread sending audio read it and divided by the freed <code>nBlockAlign</code>. Confirmed with valgrind on Fedora’s 3.33.1 build. Fixed in 3.34.0.</p>
+              <button class="btn-verify" type="button" aria-label="Debug GHSA-223f-xp9f-5p4c">Debug</button>
+            </li>
             <li class="pr advisory" data-advisory="GHSA-wr95-2j89-rj7q" data-repo="FreeRDP/FreeRDP">
               <p class="pr-meta"><span class="col-repo">FreeRDP/FreeRDP</span><span class="col-date">2026-12-03</span><span class="col-sev">Medium · CVSS 6.5</span></p>
               <h3 class="col-title"><a href="https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-wr95-2j89-rj7q" target="_blank" rel="noopener">Unbounded server channel reassembly for cliprdr, rdpdr and rail</a></h3>

@@ -1754,3 +1754,29 @@ Object.assign(window.DECK_SIMS, {
       "*https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-wr95-2j89-rj7q" ] }
   ]
 });
+
+/* Replay for the FreeRDP rdpsnd advisory published 6 Dec, from its own PoC
+   and valgrind report. */
+Object.assign(window.DECK_SIMS, {
+
+  "GHSA-223f-xp9f-5p4c": [
+    { c: "rpm -q freerdp-server   # Fedora 44's shipped libs", o: [
+      "freerdp-server-3.33.1-1.fc44" ] },
+    { c: "valgrind --fair-sched=yes ./c2srv 33962 server.crt server.key   # rdpsnd as freerdp-shadow sets it up", o: [
+      "[srv] listening",
+      "# one thread calls SendSamples() in a loop, holding priv->lock" ] },
+    { c: "./c2cli 33962 20000   # resend SNDC_FORMATS, alternating 1 and 40 PCM formats", o: [
+      "# rdpsnd_server_recv_formats() frees and reallocates client_formats without the lock" ] },
+    { c: "# valgrind, server side", o: [
+      "!Invalid read of size 2",
+      "!   at rdpsnd_server_align_wave_pdu (rdpsnd_main.c:539)",
+      "!   by rdpsnd_server_send_samples (rdpsnd_main.c:800)",
+      "! Address 0xbc07620 is 0 bytes inside a block of size 32 free'd",
+      "!   by rdpsnd_server_recv_formats (rdpsnd_main.c:203)",
+      "# a second read 12 bytes in: nBlockAlign, used as a divisor" ] },
+    { c: "# without valgrind", o: [
+      "!send_audio_pdu fails with 1359 mid send and the session drops" ] },
+    { c: "# fixed in FreeRDP 3.34.0", o: [
+      "*https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-223f-xp9f-5p4c" ] }
+  ]
+});
