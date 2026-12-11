@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T21:36:17.272Z",
+  "generated": "2026-12-11T22:38:55.483Z",
   "curated": [
     {
       "repo": "systemd/systemd",
@@ -514,6 +514,30 @@
     }
   ],
   "extra": [
+    {
+      "repo": "fluent/fluent-bit",
+      "number": 12864,
+      "title": "in_forward: check PING type length before comparing it",
+      "state": "merged",
+      "url": "https://github.com/fluent/fluent-bit/pull/12864",
+      "merged_at": "2026-12-11T19:12:07Z"
+    },
+    {
+      "repo": "coreos/afterburn",
+      "number": 1339,
+      "title": "providers: Accept SSH key names that contain `=`",
+      "state": "merged",
+      "url": "https://github.com/coreos/afterburn/pull/1339",
+      "merged_at": "2026-12-11T19:10:28Z"
+    },
+    {
+      "repo": "systemd/systemd",
+      "number": 45311,
+      "title": "sd-radv: rate limit multicast replies to router solicitations",
+      "state": "merged",
+      "url": "https://github.com/systemd/systemd/pull/45311",
+      "merged_at": "2026-12-11T07:47:12Z"
+    },
     {
       "repo": "esnet/iperf",
       "number": 2100,

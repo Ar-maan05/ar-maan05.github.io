@@ -3,13 +3,16 @@
   "downloads_display": "23,000+",
   "downloads_short": "23k+",
   "version": "2.2.0",
-  "merged_prs": 125,
-  "repos_merged": 26,
+  "merged_prs": 128,
+  "repos_merged": 27,
   "repo_merged": {
+    "coreos/afterburn": 4,
+    "systemd/systemd": 22,
     "sudo-project/sudo": 6,
     "util-linux/util-linux": 12,
     "OpenPrinting/libcupsfilters": 9,
     "ultravnc/UltraVNC": 1,
+    "fluent/fluent-bit": 1,
     "lsof-org/lsof": 5,
     "AcademySoftwareFoundation/openexr": 2,
     "fwupd/fwupd": 6,
@@ -24,14 +27,12 @@
     "cronie-crond/cronie": 2,
     "linux-pam/linux-pam": 2,
     "python/cpython": 2,
-    "coreos/afterburn": 3,
     "crmne/spotifast": 2,
     "storytold/photocraft": 9,
-    "systemd/systemd": 21,
     "BerriAI/litellm": 7,
     "lance-format/lance": 5,
     "lancedb/lancedb": 5,
     "lightpanda-io/browser": 3
   },
-  "generated": "2026-12-10T21:36:03.327Z"
+  "generated": "2026-12-11T22:38:42.592Z"
 }
