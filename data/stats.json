@@ -1,7 +1,7 @@
 {
-  "downloads": 23000,
-  "downloads_display": "23,000+",
-  "downloads_short": "23k+",
+  "downloads": 24000,
+  "downloads_display": "24,000+",
+  "downloads_short": "24k+",
   "version": "2.2.0",
   "merged_prs": 128,
   "repos_merged": 27,
@@ -34,5 +34,5 @@
     "lancedb/lancedb": 5,
     "lightpanda-io/browser": 3
   },
-  "generated": "2026-12-12T21:14:00.884Z"
+  "generated": "2026-12-13T20:35:30.432Z"
 }
