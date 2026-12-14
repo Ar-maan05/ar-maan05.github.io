@@ -3,13 +3,13 @@
   "downloads_display": "24,000+",
   "downloads_short": "24k+",
   "version": "2.2.0",
-  "merged_prs": 128,
+  "merged_prs": 131,
   "repos_merged": 27,
   "repo_merged": {
     "coreos/afterburn": 4,
     "systemd/systemd": 22,
+    "util-linux/util-linux": 15,
     "sudo-project/sudo": 6,
-    "util-linux/util-linux": 12,
     "OpenPrinting/libcupsfilters": 9,
     "ultravnc/UltraVNC": 1,
     "fluent/fluent-bit": 1,
@@ -34,5 +34,5 @@
     "lancedb/lancedb": 5,
     "lightpanda-io/browser": 3
   },
-  "generated": "2026-12-13T20:35:30.432Z"
+  "generated": "2026-12-14T23:52:11.401Z"
 }

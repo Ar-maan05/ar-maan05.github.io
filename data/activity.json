@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T20:35:41.632Z",
+  "generated": "2026-12-14T23:52:23.568Z",
   "curated": [
     {
       "repo": "systemd/systemd",
@@ -514,6 +514,30 @@
     }
   ],
   "extra": [
+    {
+      "repo": "util-linux/util-linux",
+      "number": 4824,
+      "title": "rev: don't join a line that exactly fills the buffer with the next one",
+      "state": "merged",
+      "url": "https://github.com/util-linux/util-linux/pull/4824",
+      "merged_at": "2026-12-14T12:57:18Z"
+    },
+    {
+      "repo": "util-linux/util-linux",
+      "number": 4823,
+      "title": "colcrt: don't stop after a long line when reading from a pipe",
+      "state": "merged",
+      "url": "https://github.com/util-linux/util-linux/pull/4823",
+      "merged_at": "2026-12-14T12:34:50Z"
+    },
+    {
+      "repo": "util-linux/util-linux",
+      "number": 4808,
+      "title": "hexdump: keep the characters that follow an escape sequence",
+      "state": "merged",
+      "url": "https://github.com/util-linux/util-linux/pull/4808",
+      "merged_at": "2026-12-14T12:09:52Z"
+    },
     {
       "repo": "fluent/fluent-bit",
       "number": 12864,
