@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T12:03:20.593Z",
+  "generated": "2026-12-18T11:45:29.278Z",
   "curated": [
     {
       "repo": "systemd/systemd",
@@ -514,6 +514,14 @@
     }
   ],
   "extra": [
+    {
+      "repo": "jqlang/jq",
+      "number": 3709,
+      "title": "builtin: report lookahead captures in zero-width matches",
+      "state": "merged",
+      "url": "https://github.com/jqlang/jq/pull/3709",
+      "merged_at": "2026-12-17T13:26:26Z"
+    },
     {
       "repo": "util-linux/util-linux",
       "number": 4824,

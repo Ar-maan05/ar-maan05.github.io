@@ -3,8 +3,8 @@
   "downloads_display": "24,000+",
   "downloads_short": "24k+",
   "version": "2.2.0",
-  "merged_prs": 131,
-  "repos_merged": 27,
+  "merged_prs": 132,
+  "repos_merged": 28,
   "repo_merged": {
     "coreos/afterburn": 4,
     "systemd/systemd": 22,
@@ -20,6 +20,7 @@
     "OpenPrinting/libppd": 4,
     "OpenPrinting/cups-browsed": 3,
     "esnet/iperf": 2,
+    "jqlang/jq": 1,
     "ppp-project/ppp": 3,
     "OpenPrinting/cups": 3,
     "avahi/avahi": 2,
@@ -34,5 +35,5 @@
     "lancedb/lancedb": 5,
     "lightpanda-io/browser": 3
   },
-  "generated": "2026-12-17T12:03:05.257Z"
+  "generated": "2026-12-18T11:45:13.796Z"
 }
