@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T14:11:59.997Z",
+  "generated": "2026-12-30T13:23:09.836Z",
   "curated": [
     {
       "repo": "systemd/systemd",
@@ -514,6 +514,14 @@
     }
   ],
   "extra": [
+    {
+      "repo": "aptly-dev/aptly",
+      "number": 1694,
+      "title": "config: comment out server_side_copy in the default config",
+      "state": "merged",
+      "url": "https://github.com/aptly-dev/aptly/pull/1694",
+      "merged_at": "2026-12-29T20:58:25Z"
+    },
     {
       "repo": "jqlang/jq",
       "number": 3709,

@@ -3,9 +3,10 @@
   "downloads_display": "25,000+",
   "downloads_short": "25k+",
   "version": "2.2.0",
-  "merged_prs": 132,
-  "repos_merged": 28,
+  "merged_prs": 133,
+  "repos_merged": 29,
   "repo_merged": {
+    "aptly-dev/aptly": 1,
     "coreos/afterburn": 4,
     "systemd/systemd": 22,
     "util-linux/util-linux": 15,
@@ -35,5 +36,5 @@
     "lancedb/lancedb": 5,
     "lightpanda-io/browser": 3
   },
-  "generated": "2026-12-29T14:11:46.406Z"
+  "generated": "2026-12-30T13:22:58.626Z"
 }
